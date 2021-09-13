@@ -2,6 +2,8 @@ Welcome to the ForgeTAB wiki!
 
 Depends on ForgePlaceholderAPI.
 
+Join my Discord for more support. [![Discord](https://img.shields.io/discord/831966641586831431)](https://discord.gg/7vqgtrjDGw)
+
 Example configuration
 ```yaml
 header:
