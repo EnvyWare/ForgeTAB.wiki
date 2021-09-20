@@ -4,6 +4,9 @@ Depends on ForgePlaceholderAPI.
 
 Join my Discord for more support. [![Discord](https://img.shields.io/discord/831966641586831431)](https://discord.gg/7vqgtrjDGw)
 
+Lower priorities are checked first for permissions and then it goes up the priorities. 
+For example, if Admin group has priority 90 and Mod has priority 80 then it will check for mod group first, and then Admin.
+
 Example configuration
 ```yaml
 header:
